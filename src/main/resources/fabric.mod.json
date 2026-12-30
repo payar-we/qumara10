@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "qumara",
+  "version": "${version}",
+  "name": "Qumara",
+  "description": "Boss flor carnivora",
+  "icon": "assets/qumara/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.qumara.mod.Qumara"
+    ],
+    "client": [
+      "com.qumara.mod.client.QumaraClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "gancho_liana": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/gancho-liana-2_0_0.jar"
+    }
+  ],
+  "mixins": [
+    "qumara.mixins.json"
+  ]
+}
